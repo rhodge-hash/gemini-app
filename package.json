@@ -1,0 +1,18 @@
+{
+  "name": "gemini-app",
+  "version": "1.0.0",
+  "description": "A full-stack app to explore and use Gemini models.",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "Roy Hodge Jr.",
+  "license": "ISC",
+  "dependencies": {
+    "@google/generative-ai": "^0.15.0",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2"
+  }
+}
